@@ -1,0 +1,122 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+body {
+    background: linear-gradient(to right, #ffc3a0, #ff8c94); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.login-container {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+h1 {
+    color: #e63946;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.form-control {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.form-control label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #f8f9fa;
+}
+
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+
+button[type="submit"] {
+    background-color: #e63946;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #b71c1c;
+}
+
+
+button[type="reset"] {
+    background-color: #f76c6c;
+    color: white;
+}
+
+button[type="reset"]:hover {
+    background-color: #c62828;
+}
+
+
+.create-account {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.create-account a.create {
+    text-decoration: none;
+    color: #de2a2a;
+
+}
+
+.create-account a.create:hover {
+    text-decoration: none;
+}
+
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+}
+

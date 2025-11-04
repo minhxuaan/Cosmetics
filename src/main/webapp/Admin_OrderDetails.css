@@ -1,0 +1,60 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+            .container {
+                width: 90%;
+                margin: auto;
+                padding: 30px;        
+            }
+
+            .container h1 {
+                text-align: center;
+                color: #343a40;
+                margin-bottom: 25px;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                border-radius: 10px;
+                overflow: hidden;
+                background: white;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+
+            th, td {
+                padding: 12px;
+                text-align: center;
+                border-bottom: 1px solid #dee2e6;
+            }
+
+            th {
+                background-color: #333;
+                color: white;
+            }
+
+            td img {
+                border-radius: 8px;
+            }
+
+            .btn-back {
+                display: inline-block;
+                padding: 10px 20px;
+                background-color: #6c757d;
+                color: white;
+                text-decoration: none;
+                border-radius: 8px;
+                transition: background-color 0.3s ease;
+            }
+
+            .btn-back:hover {
+                background-color: #5a6268;
+            }
+
+            strong {
+                font-size: 1.1em;
+                color: #343a40;
+            }
+

@@ -1,0 +1,76 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+h2{
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.product-detail {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    background-color: white;
+
+}
+
+.product-image {
+    width: 400px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.detail-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.detail-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.cart-input {
+    width: 60px;
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+.add-cart-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #d63031;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.add-cart-btn:hover {
+    background-color: #f37171;
+}
+
+    .product-title a {
+    text-decoration: none; 
+    color: black; 
+}
+.product-title a:hover {
+    color: #ff4081; 
+    text-decoration: none; 
+}
+
